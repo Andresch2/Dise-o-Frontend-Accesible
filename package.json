@@ -1,0 +1,16 @@
+{
+  "name": "campus-claro-a11y",
+  "version": "0.0.0",
+  "description": "Modulo accesible de gestion de cursos para un sistema academico.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.59.1",
+    "vite": "^8.0.4"
+  }
+}
